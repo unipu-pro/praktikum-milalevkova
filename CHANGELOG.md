@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.3.0](https://github.com/unipu-pro/praktikum-milalevkova/compare/v1.2.0...v1.3.0) (2026-12-01)
+
+
+### Bug Fixes
+
+* correct hello workflow YAML structure ([1ba2c38](https://github.com/unipu-pro/praktikum-milalevkova/commit/1ba2c38be391e11b9e22252875a931c1bd729a71))
+
+
+### Continuous Integration
+
+* add release workflow ([fdfa461](https://github.com/unipu-pro/praktikum-milalevkova/commit/fdfa4611b8c40b123a8b79c5b774066d7b35ed29))
+
 ## [1.2.0](https://github.com/unipu-pro/praktikum-milalevkova/compare/v1.1.0...v1.2.0) (2026-11-09)
 
 
